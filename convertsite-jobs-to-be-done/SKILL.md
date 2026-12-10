@@ -5,6 +5,8 @@ description: Bepaal de taak van een websitepagina binnen de customer journeys, b
 
 # De taak van de pagina
 
+Created by Bas Hennephof, from [ConvertSite](https://www.convertsite.com/).
+
 Elke pagina moet de bezoeker helpen concrete vooruitgang te boeken. Bepaal eerst die vooruitgang en beoordeel de pagina daaraan. Lever een compacte, onderbouwde paginabrief die de taak én de passende uitvoering specificeert, bruikbaar voor analyse, ontwerp of een gerichte verbetering. Antwoord in de taal van de gebruiker.
 
 ## Aansluiting en scope
