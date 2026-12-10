@@ -6,7 +6,7 @@ AI skills by Bas Hennephof, from [ConvertSite](https://www.convertsite.com/). St
 
 - [Website Jobs to Be Done](convertsite-jobs-to-be-done/SKILL.md): work out what a website page should help its visitor do, how well the page supports that job, and what to improve.
 
-The `convertsite-jobs-to-be-done/` directory contains a standalone edition of Bas's website Jobs to Be Done skill, with Dutch instructions and Codex metadata in `agents/openai.yaml`. It works with any website and does not require other skills. The folder and invocation name retain their original identifier.
+The `convertsite-jobs-to-be-done/` directory contains a standalone edition of Bas's website Jobs to Be Done skill, with English instructions and Codex metadata in `agents/openai.yaml`. It works with any website and does not require other skills. The folder and invocation name retain their original identifier.
 
 ## What it does
 
