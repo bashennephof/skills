@@ -1,12 +1,12 @@
-# Skills by Bas Hennephof
+# Skills by Bas Hennephof, from ConvertSite
 
-A collection of AI skills, starting with Jobs to Be Done for website pages.
+AI skills by Bas Hennephof, from [ConvertSite](https://www.convertsite.com/). Starting with Jobs to Be Done for website pages.
 
 ## Available skills
 
-- [ConvertSite Jobs to Be Done](convertsite-jobs-to-be-done/SKILL.md): work out what a website page should help its visitor do, how well the page supports that job, and what to improve.
+- [Website Jobs to Be Done](convertsite-jobs-to-be-done/SKILL.md): work out what a website page should help its visitor do, how well the page supports that job, and what to improve.
 
-The `convertsite-jobs-to-be-done/` directory is an unchanged copy of Bas's original skill, including its Dutch instructions and Codex metadata in `agents/openai.yaml`.
+The `convertsite-jobs-to-be-done/` directory contains a standalone edition of Bas's website Jobs to Be Done skill, with Dutch instructions and Codex metadata in `agents/openai.yaml`. It works with any website and does not require other skills. The folder and invocation name retain their original identifier.
 
 ## What it does
 
@@ -30,12 +30,6 @@ that job, and the most useful improvement. Do not change the website.
 ```
 
 The assistant needs access to the page and its relevant routes to provide an evidence-based assessment. The instructions ask it to answer in your language.
-
-## ConvertSite workflow references
-
-This is the original ConvertSite-oriented skill, not a rewritten standalone edition. It mentions other skills used in ConvertSite workflows: `convertsite-usecase`, `convertsite-website-diagnosis`, and `convertsite-interaction-flow`. Those skills are not included here. Some workflow instructions require them; this repository does not supply their implementation.
-
-The original also names Fundamentals' conversion dock and Marble's rolling marble with a choice menu as project examples. Those are examples, not mandatory design patterns.
 
 ## Background
 
