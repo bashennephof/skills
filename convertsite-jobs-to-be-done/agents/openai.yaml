@@ -1,4 +1,4 @@
 interface:
   display_name: "Website Jobs to Be Done"
-  short_description: "Bepaal de paginataak en een passende uitvoeringsvorm"
-  default_prompt: "Gebruik $convertsite-jobs-to-be-done om de taak van deze pagina te bepalen en uit te werken waar en hoe de bezoeker die vervult."
+  short_description: "Define the page job and a suitable implementation"
+  default_prompt: "Use $convertsite-jobs-to-be-done to define this page's job and specify where and how the visitor completes it."
